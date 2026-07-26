@@ -1,0 +1,21 @@
+# Compiled binaries/executables
+build/
+neoshell
+minishell
+
+# Object files and dependency files
+*.o
+*.d
+
+# Temporary or output testing files
+*.txt
+out.txt
+*.log
+
+# OS generated files (Windows/Mac)
+Thumbs.db
+.DS_Store
+
+# IDE configurations
+.vscode/
+.idea/
